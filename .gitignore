@@ -1,0 +1,19 @@
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+
+# Ignore log files
+*.log
+
+# Ignore binary / generated files
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore temp files
+*.tmp

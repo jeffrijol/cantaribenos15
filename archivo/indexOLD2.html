@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cantaribeños: planos para volver a armar las marionetas que Marta hizo hace 15 años, un regalo de Jeffry a Marta. Diseño inspirado en neo-mirai: optimism with warmth, las marionetas finalizadas se ven juntas en misma fila.">
+  <title>Cantaribeños — Planos para volver a armar</title>
+  <style>
+    /* ── ROOT & PALETTE NEO-MIRAI ────────────────────────────────────── */
+    :root {
+      --bg-cream: #FAF8F0;
+      --bg-warm: #F7E7D2;
+      --surface: #FFFFFF;
+      --surface-soft: #F4EFE4;
+      --border: #D1C4B4;
+      --ink: #211B16;
+      --ink-muted: #6B6057;
+      --amber: #E89B4B;
+      --golden: #D4A853;
+      --terracotta: #A85836;
+      --muted-terracotta: #8C4A2F;
+      --navy-dark: #1E1E22;
+      --shadow-soft: 0 4px 12px rgba(33, 27, 22, 0.08);
+      --shadow-card: 0 8px 24px rgba(33, 27, 22, 0.12);
+      --radius: 14px;
+      --radius-sm: 8px;
+    }
+
+    /* ── PATRONES SUTILES NEO-MIRAI ─────────────────────────────────── */
+    .neo-pattern {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image: 
+        radial-gradient(ellipse at 20% 20%, rgba(220, 185, 110, 0.08) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 80%, rgba(212, 168, 83, 0.05) 0%, transparent 50%),
+        linear-gradient(135deg, rgba(247, 231, 210, 0.3) 0%, rgba(250, 248, 240, 0.3) 100%);
+      background-size: 400px 400px;
+      animation: neo-float 20s ease-in-out infinite;
+    }
+    @keyframes neo-float {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(30px, -30px) scale(1.05); }
+    }
+
+    body {
+      font-family: 'Georgia', 'Merriweather', 'Times New Roman', serif;
+      background: var(--bg-cream);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      max-width: 100%;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      background-image: 
+        pattern-url('data:image/svg+xml,%3Csvg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"%3E%3Cg fill="none" fill-rule="evenodd"%3E%3Cg fill="%23E89B4B" fill-opacity="0.03"%3E%3Cpath d="M0 0h40v40H0zM20 0h20v20H20zM0 20h20v20H0z"/%3E%3C/g%3E%3C/svg%3A');
+      background-size: 400px 400px;
+      opacity: 0.3;
+      pointer-events: none;
+    }
+
+    /* Reducir opacidad de los overlays en pantallas pequeñas */
+    @media (max-width: 640px) {
+      body::before { opacity: 0.15; }
+      .neo-pattern { display: none; }
+    }
+
+    /* ── IMÁGEN DE HÉROE ILUSTRADO NEO-MIRAI ─────────────────────────── */
+    .hero-bg {
+      position: relative;
+      background: linear-gradient(135deg, var(--bg-warm) 0%, var(--bg-cream) 100%);
+      border-bottom: 4px solid var(--golden);
+      overflow: hidden;
+    }
+    .hero-bg::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: 
+        radial-gradient(ellipse at 30% 20%, rgba(220, 185, 110, 0.18) 0%, transparent 50%),
+        radial-gradient(ellipse at 70% 80%, rgba(212, 168, 83, 0.15) 0%, transparent 50%);
+      animation: float-hero 20s ease-in-out infinite;
+      pointer-events: none;
+    }
+    @keyframes float-hero {
+      0%, 100% { transform: translate(0, 0) rotate(0deg); }
+      50% { transform: translate(30px, -30px) rotate(2deg); }
+    }
+    .hero-canvas {
+      position: relative;
+      z-index: 2;
+      min-height: 280px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-canvas svg {
+      width: 100%;
+      max-width: 620px;
+      height: auto;
+      display: block;
+    }
+
+    /* ── CONTAINER ──────────────────────────────────────────────────── */
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 20px 48px;
+    }
+
+    /* ── HEADING & BRAND ────────────────────────────────────────────── */
+    .site-brand {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .brand-kicker {
+      font-family: 'Georgia', serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--muted-terracotta);
+      margin-bottom: 8px;
+      display: block;
+    }
+    .site-brand h1 {
+      font-family: 'Georgia', serif;
+      font-size: 2.4rem;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      color: var(--ink);
+      margin-bottom: 12px;
+      line-height: 1.3;
+    }
+    .site-brand p {
+      font-family: 'Georgia', serif;
+      font-size: 1.15rem;
+      color: var(--ink-muted);
+      max-width: 60ch;
+      margin: 0 auto;
+    }
+
+    /* ── SECCIÓN: LAS DOS MARIONETAS JUNTAS (MISMA FILA, TAMANO REDUCIDO) ─ */
+    .hero-puppets {
+      background: var(--surface);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-card);
+      padding: 20px 28px 0;
+      margin-bottom: 32px;
+      overflow: hidden;
+      position: relative;
+    }
+    .hero-puppets::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--amber), var(--golden));
+    }
+    .puppets-row {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .puppet-card {
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 16px 12px;
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      flex: 1;
+      max-width: 400px;
+    }
+    .puppet-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(33, 27, 22, 0.15);
+    }
+    .puppet-card svg {
+      width: 100%;
+      height: auto;
+      margin-bottom: 8px;
+      filter: sepia(0.1) saturate(1.3) contrast(1.1);
+    }
+    .puppet-card h3 {
+      font-family: 'Georgia', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .puppet-card p {
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+    .puppet-card .badge {
+      display: inline-block;
+      padding: 3px 8px;
+      background: var(--amber);
+      color: var(--navy-dark);
+      border-radius: 999px;
+      font-size: 0.65rem;
+      font-weight: 600;
+      margin-top: 6px;
+    }
+
+    /* ── SECCIÓN: NUESTRO VIAJE CANTARIBEÑO ─────────────────────────── */
+    .journey-section {
+      background: var(--surface-soft);
+      border-radius: var(--radius);
+      padding: 30px 24px;
+      margin-bottom: 32px;
+      position: relative;
+    }
+    .journey-section::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--terracotta), var(--amber));
+      border-radius: 0 0 var(--radius) var(--radius);
+    }
+    .journey-kicker {
+      font-family: 'Georgia', serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted-terracotta);
+      margin-bottom: 10px;
+      display: inline-block;
+    }
+    .journey-text p {
+      font-size: 1rem;
+      color: var(--ink-muted);
+      line-height: 1.7;
+      margin: 0 0 12px;
+    }
+    .journey-text p:first-of-type {
+      color: var(--ink);
+      font-style: italic;
+      margin-bottom: 16px;
+    }
+    .journey-text p + p {
+      color: var(--ink-muted);
+    }
+    .timeline-mini {
+      list-style: none;
+      display: flex;
+      gap: 16px;
+      margin: 20px 0;
+      padding: 0;
+      color: var(--ink-muted);
+      font-size: 0.85rem;
+    }
+    .timeline-mini li {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .timeline-mini span {
+      font-family: 'Georgia', serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--amber);
+      min-width: 18px;
+    }
+
+    /* ── BOTÓN EXPANSIBLE DE MATERIALES Y PASOS ──────────────────────── */
+    .materials-section {
+      margin-bottom: 32px;
+    }
+    .materials-trigger {
+      width: 100%;
+      text-align: left;
+      margin-bottom: 12px;
+    }
+    .materials-btn {
+      width: 100%;
+      text-align: left;
+      padding: 14px 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-family: 'Georgia', serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: all 0.2s ease;
+    }
+    .materials-btn:hover { background: var(--surface-soft); }
+    .materials-btn.expanded { border-radius: var(--radius-sm) var(--radius-sm) 0 0; border-color: var(--amber); }
+    .materials-btn .btn-arrow { transition: transform 0.2s ease; }
+    .materials-btn.expanded .btn-arrow { transform: rotate(180deg); }
+    .materials-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out, padding 0.3s ease;
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      border-top: none;
+      border-radius: 0 0 var(--radius) var(--radius);
+      margin-top: -1px;
+    }
+    .materials-content.expanded { max-height: 2000px; padding: 20px 24px; }
+    .materials-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    .materials-item {
+      padding: 12px 14px;
+      background: var(--surface-soft);
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      line-height: 1.5;
+      color: var(--ink);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .materials-item input[type="checkbox"] {
+      margin: 0;
+      width: 16px;
+      height: 16px;
+      accent-color: var(--amber);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .materials-item strong { color: var(--terracotta); }
+    .materials-item span { flex: 1; }
+
+    /* ── VISOR DE PLANTILLAS SVG ────────────────────────────────────── */
+    .svg-viewer {
+      background: var(--surface);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      margin-bottom: 32px;
+    }
+    .svg-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-cream);
+    }
+    .svg-header h2 {
+      font-family: 'Georgia', serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .svg-nav {
+      display: flex;
+      gap: 8px;
+    }
+    .svg-nav-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    .svg-nav-btn:hover { background: var(--surface-soft); color: var(--ink); }
+    .svg-nav-btn.active { background: var(--amber); color: var(--navy-dark); }
+    .svg-content {
+      padding: 16px;
+    }
+    .svg-content img {
+      width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+    .svg-info {
+      margin-top: 8px;
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+      text-align: center;
+    }
+
+    /* ── CHECKLIST RÁPIDO (resumen) ────────────────────────────────── */
+    .quick-checklist {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 32px;
+      display: none;
+    }
+    .quick-checklist.expanded { display: block; }
+    .quick-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+    }
+    .quick-item {
+      padding: 8px 10px;
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 0.8rem;
+    }
+    .quick-item input[type="checkbox"] {
+      margin-right: 6px;
+      width: 15px;
+      height: 15px;
+      accent-color: var(--amber);
+      flex-shrink: 0;
+    }
+    .quick-item span { flex: 1; }
+
+    /* ── GALERÍA DE FOTOS ORIGINALES ────────────────────────────────── */
+    .photos-section {
+      margin-bottom: 32px;
+    }
+    .photos-kicker {
+      font-family: 'Georgia', serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted-terracotta);
+      margin-bottom: 12px;
+      display: block;
+    }
+    .polaroid-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+    .polaroid {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 12px rgba(33, 27, 22, 0.12);
+      border-radius: var(--radius-sm);
+      padding: 8px;
+    }
+    .polaroid img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+      margin-bottom: 4px;
+      filter: sepia(0.1) saturate(0.95) contrast(1.02);
+    }
+    .polaroid figcaption {
+      font-size: 0.65rem;
+      color: var(--ink-muted);
+      text-align: center;
+      padding: 0 2px;
+    }
+
+    /* ── ETIQUETAS / CÓDIGOS ────────────────────────────────────────── */
+    .tags-section {
+      margin-bottom: 32px;
+    }
+    .tags-kicker {
+      font-family: 'Georgia', serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted-terracotta);
+      margin-bottom: 12px;
+      display: block;
+    }
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .tag {
+      display: inline-block;
+      padding: 4px 8px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      font-size: 0.7rem;
+      color: var(--ink-muted);
+      font-family: inherit;
+    }
+
+    /* ── FOOTER ──────────────────────────────────────────────────────── */
+    .site-footer {
+      text-align: center;
+      padding: 20px 16px;
+      color: var(--ink-muted);
+      font-size: 0.8rem;
+    }
+    .site-footer a {
+      color: var(--amber);
+      text-decoration: underline;
+    }
+
+    /* ── RESPONSIVE ──────────────────────────────────────────────────── */
+    @media (max-width: 640px) {
+      .site-brand h1 { font-size: 1.6rem; }
+      .puppets-row { gap: 12px; }
+      .journey-section { padding: 20px 12px; }
+      .materials-btn { font-size: 0.8rem; padding: 12px 14px; }
+      .polaroid-grid { grid-template-columns: 1fr 1fr; }
+      .tags-section { margin-bottom: 20px; }
+    }
+
+    /* ── PRINT STYLE ─────────────────────────────────────────────────── */
+    @media print {
+      body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .hero-bg, .site-header, .badges, .site-footer, .materials-trigger, .materials-btn, .materials-content, .quick-checklist, .svg-nav, .checklist-item:hover { display: none !important; }
+      .puppet-card, .journey-section, .svg-viewer, .materials-content, .quick-checklist, .polaroid, .tag-list { break-inside: avoid; }
+      .print-page { width: 210mm; height: 297mm; margin: 0; padding: 0; page-break-after: always; break-after: page; }
+      .print-page:last-child { page-break-after: auto; break-after: auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── CABECERA: HÉROE ILUSTRADO NEO-MIRAI ─────────────────────────── -->
+  <header class="site-header" style="border-bottom: none;">
+    <div class="hero-bg">
+      <div class="hero-canvas">
+        <!-- Ilustración hero estilo neo-mirai: dos marionetas colgando de una cruceta -->
+        <svg viewBox="0 0 620 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Las dos marionetas Cantaribeños - Jeffry y Marta - ilustración cálida neo-mirai">
+          <defs>
+            <pattern id="pat-geo" width="40" height="40" patternUnits="userSpaceOnUse">
+              <rect width="20" height="20" fill="#FFF8F0"/>
+              <line x1="0" y1="20" x2="20" y2="20" stroke="#D2B48C" stroke-width="0.8" stroke-dasharray="2,2"/>
+              <line x1="20" y1="0" x2="20" y2="20" stroke="#D2B48C" stroke-width="0.8" stroke-dasharray="2,2"/>
+            </pattern>
+            <pattern id="pat-lines" width="20" height="20" patternUnits="userSpaceOnUse">
+              <line x1="0" y1="0" x2="10" y2="10" stroke="#D2B48C" stroke-width="1" stroke-opacity="0.5"/>
+              <line x1="10" y1="10" x2="20" y2="0" stroke="#D2B48C" stroke-width="1" stroke-opacity="0.5"/>
+            </pattern>
+          </defs>
+          <rect width="620" height="380" fill="var(--bg-warm)"/>
+          <g fill="#D2B48C" opacity="0.3">
+            <rect x="0" y="0" width="620" height="380" fill="url(#pat-geo)"/>
+          </g>
+          <g stroke="#D2B48C" stroke-width="0.8" stroke-dasharray="3,2" opacity="0.6">
+            <line x1="100" y1="50" x2="520" y2="50"/>
+            <line x1="150" y1="80" x2="470" y2="80"/>
+            <line x1="200" y1="120" x2="420" y2="120"/>
+            <line x1="250" y1="160" x2="370" y2="160"/>
+            <line x1="300" y1="200" x2="320" y2="200"/>
+          </g>
+          <g font-family="Georgia, serif" text-anchor="middle" dominant-baseline="middle">
+            <text x="160" y="50" font-size="1.2rem" fill="#211B16">Jeffry</text>
+            <text x="460" y="50" font-size="1.2rem" fill="#211B16">Marta</text>
+            <text x="310" y="330" font-size="1rem" fill="#6B6057" text-transform="uppercase">Cantaribeños</text>
+          </g>
+          <g transform="translate(310, 190)">
+            <line x1="-150" y1="0" x2="150" y2="0" stroke="#D2B48C" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="0" y1="-120" x2="0" y2="120" stroke="#D2B48C" stroke-width="2.5" stroke-linecap="round"/>
+            <polygon points="0,-10 5,-5 0,5 -5,-5" fill="#D2B48C"/>
+          </g>
+          <g fill="#211B16" opacity="0.9">
+            <path d="M80 180 Q 60 140 40 170 Q 20 200 50 230 Q 60 260 80 240 Q 90 220 80 180"/>
+            <circle cx="70" cy="170" r="4" fill="#E89B4B"/>
+            <path d="M280 180 Q 300 140 320 170 Q 340 200 330 230 Q 320 260 300 240 Q 290 220 280 180"/>
+            <circle cx="310" cy="170" r="4" fill="#D4A853"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="site-brand">
+        <div class="brand-kicker">Cantaribeños</div>
+        <h1>Para Marta, mi cantaribeña</h1>
+        <p>Hace 15 años, cuando coincidimos los cantaribeños, me hiciste estas marionetas. Se perdieron. ¿ Y si hacemos unos planos para volver a armarlas.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── SECCIÓN PRINCIPAL ──────────────────────────────────────────── -->
+  <main class="container">
+
+    <!-- ── SECCIÓN: LAS DOS MARIONETAS JUNTAS EN FONDO CÁLIDO ──────────────── -->
+    <section class="hero-puppets">
+      <div class="container">
+        <div class="puppets-row">
+          <!-- Marioneta Jeffry (Cantaribeño) - 3D vectorial completado -->
+          <div class="puppet-card">
+            <svg viewBox="0 0 340 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vista 3D del cantaribeño Jeffry armado y colgado de su cruceta">
+              <defs>
+                <pattern id="iso-cuadros" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)">
+                  <rect width="12" height="12" fill="#FFFFFF"/>
+                  <rect x="0" y="0" width="6" height="12" fill="#87CEEB" fill-opacity="0.6"/>
+                  <rect x="0" y="0" width="12" height="6" fill="#5DADE2" fill-opacity="0.45"/>
+                  <line x1="0" y1="0" x2="12" y2="0" stroke="#4A90B8" stroke-width="0.6"/>
+                  <line x1="0" y1="0" x2="0" y2="12" stroke="#4A90B8" stroke-width="0.6"/>
+                </pattern>
+              </pattern>
+            </defs>
+            <ellipse cx="168" cy="436" rx="68" ry="12" fill="#D9D1C5" opacity="0.7"/>
+            <g id="chico-cruceta">
+              <polygon points="94,48 228,24 242,32 108,56" fill="#DFC39D" stroke="#231F1D" stroke-width="1.4" stroke-linejoin="round"/>
+              <polygon points="94,48 108,56 108,63 94,55" fill="#A98456" stroke="#231F1D" stroke-width="1.2" stroke-linejoin="round"/>
+              <polygon points="108,56 242,32 242,39 108,63" fill="#B89364" stroke="#231F1D" stroke-width="1.2" stroke-linejoin="round"/>
+              <polygon points="122,22 216,58 202,65 108,29" fill="#E8D2B2" stroke="#231F1D" stroke-width="1.4" stroke-linejoin="round"/>
+              <polygon points="108,29 202,65 202,71 108,35" fill="#B89364" stroke="#231F1D" stroke-width="1.2" stroke-linejoin="round"/>
+              <circle cx="166" cy="41" r="2.6" fill="#2AA198" stroke="#231F1D" stroke-width="0.8"/>
+              <circle cx="118" cy="30" r="2.6" fill="#FF00FF" stroke="#231F1D" stroke-width="0.8"/>
+              <circle cx="208" cy="60" r="2.6" fill="#FF00FF" stroke="#231F1D" stroke-width="0.8"/>
+              <circle cx="104" cy="52" r="2.6" fill="#FF00FF" stroke="#231F1D" stroke-width="0.8"/>
+              <circle cx="230" cy="30" r="2.6" fill="#FF00FF" stroke="#231F1D" stroke-width="0.8"/>
+            </g>
+            <g stroke="#64748B" stroke-width="1.15" stroke-dasharray="3,2" opacity="0.85">
+              <line x1="166" y1="41" x2="168" y2="96"/>
+              <line x1="118" y1="30" x2="96" y2="255"/>
+              <line x1="208" y1="60" x2="232" y2="252"/>
+              <line x1="104" y1="52" x2="132" y2="338"/>
+              <line x1="230" y1="30" x2="195" y2="338"/>
+            </g>
+            <g id="chico-pierna-izq">
+              <polygon points="126,272 150,275 147,326 123,323" fill="url(#iso-cuadros)" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="150,275 162,268 159,319 147,326" fill="#9BC9E0" stroke="#231F1D" stroke-width="1.3"/>
+              <circle cx="135" cy="332" r="3.5" fill="#FF00FF" stroke="#FFFFFF" stroke-width="1"/>
+              <polygon points="124,336 144,338 141,386 121,384" fill="#5C3A1E" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="144,338 154,332 151,380 141,386" fill="#422813" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="113,384 143,387 154,379 125,377" fill="#3CC7BC" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="113,384 143,387 154,412 113,408" fill="#2AA198" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="143,387 154,379 154,404 143,412" fill="#1B766F" stroke="#231F1D" stroke-width="1.3"/>
+            </g>
+            <g id="chico-pierna-der">
+              <polygon points="174,274 198,270 202,321 178,325" fill="url(#iso-cuadros)" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="198,270 209,263 213,314 202,321" fill="#9BC9E0" stroke="#231F1D" stroke-width="1.3"/>
+              <circle cx="191" cy="331" r="3.5" fill="#FF00FF" stroke="#FFFFFF" stroke-width="1"/>
+              <polygon points="180,336 200,334 204,382 184,384" fill="#5C3A1E" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="200,334 210,328 214,376 204,382" fill="#422813" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="181,384 211,381 222,374 193,376" fill="#3CC7BC" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="181,384 211,381 213,407 183,409" fill="#2AA198" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="211,381 222,374 224,399 213,407" fill="#1B766F" stroke="#231F1D" stroke-width="1.3"/>
+            </g>
+            <g id="chico-brazo-izq">
+              <polygon points="109,185 129,189 119,232 99,227" fill="#4A2F14" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="109,185 99,227 92,223 102,181" fill="#35200C" stroke="#231F1D" stroke-width="1.3"/>
+              <circle cx="106" cy="233" r="3.3" fill="#FF00FF" stroke="#FFFFFF" stroke-width="1"/>
+              <polygon points="97,236 115,240 103,279 86,274" fill="#5C3A1E" stroke="#231F1D" stroke-width="1.3"/>
+            </g>
+            <g id="chico-torso">
+              <polygon points="124,174 190,174 206,162 140,162" fill="#63411F" stroke="#231F1D" stroke-width="1.4"/>
+              <polygon points="124,174 190,174 196,274 120,274" fill="#4A2F14" stroke="#231F1D" stroke-width="1.4"/>
+              <polygon points="190,174 206,162 212,260 196,274" fill="#331F0B" stroke="#231F1D" stroke-width="1.4"/>
+              <g transform="translate(132, 232)">
+                <rect x="0" y="0" width="4.5" height="22" fill="#2E7D32"/>
+                <rect x="4.5" y="0" width="4.5" height="22" fill="#FDD835"/>
+                <rect x="9" y="0" width="4.5" height="22" fill="#C62828"/>
+                <rect x="0" y="0" width="13.5" height="22" fill="none" stroke="#1A1108" stroke-width="0.9"/>
+              </g>
+              <circle cx="122" cy="182" r="3.3" fill="#FF00FF" stroke="#FFFFFF" stroke-width="1"/>
+              <circle cx="195" cy="182" r="3.3" fill="#FF00FF" stroke="#FFFFFF" stroke-width="1"/>
+            </g>
+            <g id="chico-brazo-der">
+              <polygon points="198,184 218,180 229,224 209,228" fill="#4A2F14" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="218,180 226,174 237,218 229,224" fill="#35200C" stroke="#231F1D" stroke-width="1.3"/>
+              <circle cx="221" cy="230" r="3.3" fill="#FF00FF" stroke="#FFFFFF" stroke-width="1"/>
+              <polygon points="213,234 231,230 242,269 224,274" fill="#5C3A1E" stroke="#231F1D" stroke-width="1.3"/>
+            </g>
+            <rect x="159" y="154" width="14" height="14" rx="2" fill="#4D3018" stroke="#231F1D" stroke-width="1.2"/>
+            <g id="chico-cabeza">
+              <polygon points="132,102 188,102 188,158 132,158" fill="#5C3A1E" stroke="#231F1D" stroke-width="1.4"/>
+              <polygon points="188,102 206,89 206,145 188,158" fill="#462A13" stroke="#231F1D" stroke-width="1.4"/>
+              <polygon points="132,102 188,102 206,89 150,89" fill="#4C2B15" stroke="#231F1D" stroke-width="1.4"/>
+              <polygon points="132,102 188,102 188,116 176,113 160,116 144,113 132,116" fill="#3E2210" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="188,102 206,89 206,125 196,128 188,116" fill="#2E180A" stroke="#231F1D" stroke-width="1.3"/>
+              <g id="chico-gafas-3d">
+                <polygon points="178,128 202,117 202,121 178,132" fill="#FFFFFF" stroke="#231F1D" stroke-width="1.1"/>
+                <rect x="155" y="128" width="10" height="3.2" fill="#FFFFFF" stroke="#231F1D" stroke-width="1"/>
+                <circle cx="145" cy="130" r="11" fill="#FFFFFF" stroke="#231F1D" stroke-width="1.3"/>
+                <circle cx="145" cy="130" r="7.2" fill="#DCEFF7" stroke="#231F1D" stroke-width="1.1"/>
+                <line x1="141" y1="126" x2="145" y2="124" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/>
+                <circle cx="174" cy="130" r="11" fill="#FFFFFF" stroke="#231F1D" stroke-width="1.3"/>
+                <circle cx="174" cy="130" r="7.2" fill="#DCEFF7" stroke="#231F1D" stroke-width="1.1"/>
+                <line x1="170" y1="126" x2="174" y2="124" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/>
+              </g>
+            </g>
+          </svg>
+          <div style="margin-top: 6px; max-width: 200px;">
+            <h3 style="font-family: 'Georgia', serif; font-size: 0.9rem; color: var(--ink); margin-bottom: 2px;">🧒 Jeffry · El cantaribeño</h3>
+            <p style="font-size: 0.7rem; color: var(--ink-muted); margin: 0;">
+              Gafas redondas, camiseta con parche, shorts de cuadros, zapatos turquesa
+            </p>
+            <span class="badge badge--teal" style="font-size: 0.6rem; margin-top: 4px;">Hecho a mano por Marta</span>
+          </div>
+        </div>
+
+        <!-- Marioneta Marta (Cantaribeña) - 3D vectorial completado -->
+        <div class="puppet-card">
+          <svg viewBox="0 0 340 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vista 3D de la cantaribeña Marta armada y colgada de su cruceta">
+            <defs>
+              <pattern id="iso-lunares" width="14" height="14" patternUnits="userSpaceOnUse">
+                <rect width="14" height="14" fill="#1C1C2E"/>
+                <circle cx="3.5" cy="3.5" r="2.1" fill="#FFFFFF"/>
+                <circle cx="10.5" cy="10.5" r="2.1" fill="#FFFFFF"/>
+              </pattern>
+              <pattern id="iso-lunares-dark" width="14" height="14" patternUnits="userSpaceOnUse">
+                <rect width="14" height="14" fill="#11111F"/>
+                <circle cx="3.5" cy="3.5" r="2.0" fill="#DDE2EB"/>
+                <circle cx="10.5" cy="10.5" r="2.0" fill="#DDE2EB"/>
+              </pattern>
+            </defs>
+            <ellipse cx="168" cy="436" rx="68" ry="12" fill="#D9D1C5" opacity="0.7"/>
+            <g id="chica-cruceta">
+              <polygon points="94,48 228,24 242,32 108,56" fill="#DFC39D" stroke="#231F1D" stroke-width="1.4" stroke-linejoin="round"/>
+              <polygon points="94,48 108,56 108,63 94,55" fill="#A98456" stroke="#231F1D" stroke-width="1.2" stroke-linejoin="round"/>
+              <polygon points="108,56 242,32 242,39 108,63" fill="#B89364" stroke="#231F1D" stroke-width="1.2" stroke-linejoin="round"/>
+              <polygon points="122,22 216,58 202,65 108,29" fill="#E8D2B2" stroke="#231F1D" stroke-width="1.4" stroke-linejoin="round"/>
+              <polygon points="108,29 202,65 202,71 108,35" fill="#B89364" stroke="#231F1D" stroke-width="1.2" stroke-linejoin="round"/>
+              <circle cx="166" cy="41" r="2.6" fill="#2AA198" stroke="#231F1D" stroke-width="0.8"/>
+              <circle cx="118" cy="30" r="2.6" fill="#FF00FF" stroke="#231F1D" stroke-width="0.8"/>
+              <circle cx="208" cy="60" r="2.6" fill="#FF00FF" stroke="#231F1D" stroke-width="0.8"/>
+              <circle cx="104" cy="52" r="2.6" fill="#FF00FF" stroke="#231F1D" stroke-width="0.8"/>
+              <circle cx="230" cy="30" r="2.6" fill="#FF00FF" stroke="#231F1D" stroke-width="0.8"/>
+            </g>
+            <g stroke="#64748B" stroke-width="1.15" stroke-dasharray="3,2" opacity="0.85">
+              <line x1="166" y1="41" x2="168" y2="96"/>
+              <line x1="118" y1="30" x2="96" y2="255"/>
+              <line x1="208" y1="60" x2="232" y2="252"/>
+              <line x1="104" y1="52" x2="136" y2="338"/>
+              <line x1="230" y1="30" x2="191" y2="338"/>
+            </g>
+            <g id="chica-piernas">
+              <circle cx="139" cy="332" r="3.4" fill="#FF00FF" stroke="#FFFFFF" stroke-width="1"/>
+              <polygon points="128,325 147,327 144,385 125,383" fill="#F4A0A0" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="147,327 156,321 153,379 144,385" fill="#DC8383" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="116,384 146,387 156,379 128,377" fill="#3CC7BC" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="116,384 146,387 146,412 116,408" fill="#2AA198" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="146,387 156,379 156,404 146,412" fill="#1B766F" stroke="#231F1D" stroke-width="1.3"/>
+              <circle cx="187" cy="332" r="3.4" fill="#FF00FF" stroke="#FFFFFF" stroke-width="1"/>
+              <polygon points="175,327 194,325 198,383 179,385" fill="#F4A0A0" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="194,325 203,319 207,377 198,383" fill="#DC8383" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="176,384 206,381 217,374 188,376" fill="#3CC7BC" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="206,381 217,374 219,399 208,407" fill="#1B766F" stroke="#231F1D" stroke-width="1.3"/>
+            </g>
+            <g id="chica-brazo-izq">
+              <polygon points="110,185 129,189 120,231 101,226" fill="url(#iso-lunares)" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="110,185 101,226 94,222 103,181" fill="url(#iso-lunares-dark)" stroke="#231F1D" stroke-width="1.3"/>
+              <circle cx="107" cy="233" r="3.2" fill="#FF00FF" stroke="#FFFFFF" stroke-width="1"/>
+              <polygon points="99,236 116,240 105,279 88,274" fill="#F4A0A0" stroke="#231F1D" stroke-width="1.3"/>
+            </g>
+            <g id="chica-vestido">
+              <polygon points="126,174 188,174 204,162 142,162" fill="#2B2B45" stroke="#231F1D" stroke-width="1.4"/>
+              <polygon points="126,174 188,174 202,326 114,326" fill="url(#iso-lunares)" stroke="#231F1D" stroke-width="1.4"/>
+              <polygon points="188,174 204,162 216,312 202,326" fill="url(#iso-lunares-dark)" stroke="#231F1D" stroke-width="1.4"/>
+              <g transform="translate(157, 200)">
+                <circle cx="0" cy="0" r="6.8" fill="#C4A484" stroke="#231F1D" stroke-width="1.1"/>
+                <circle cx="-2" cy="-2" r="1" fill="#231F1D"/>
+                <circle cx="2" cy="-2" r="1" fill="#231F1D"/>
+                <circle cx="-2" cy="2" r="1" fill="#231F1D"/>
+                <circle cx="2" cy="2" r="1" fill="#231F1D"/>
+                <circle cx="0" cy="20" r="6.8" fill="#C4A484" stroke="#231F1D" stroke-width="1.1"/>
+                <circle cx="-2" cy="18" r="1" fill="#231F1D"/>
+                <circle cx="2" cy="18" r="1" fill="#231F1D"/>
+                <circle cx="-2" cy="22" r="1" fill="#231F1D"/>
+                <circle cx="2" cy="22" r="1" fill="#231F1D"/>
+              </g>
+              <circle cx="123" cy="182" r="3.2" fill="#FF00FF" stroke="#FFFFFF" stroke-width="1"/>
+              <circle cx="193" cy="182" r="3.2" fill="#FF00FF" stroke="#FFFFFF" stroke-width="1"/>
+            </g>
+            <g id="chica-brazo-der">
+              <polygon points="196,184 215,180 225,223 206,227" fill="url(#iso-lunares)" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="215,180 223,174 233,217 225,223" fill="url(#iso-lunares-dark)" stroke="#231F1D" stroke-width="1.3"/>
+              <circle cx="218" cy="230" r="3.2" fill="#FF00FF" stroke="#FFFFFF" stroke-width="1"/>
+              <polygon points="210,234 227,230 238,269 221,274" fill="#F4A0A0" stroke="#231F1D" stroke-width="1.3"/>
+            </g>
+            <rect x="158" y="154" width="14" height="14" rx="2" fill="#EC8E8E" stroke="#231F1D" stroke-width="1.2"/>
+            <g id="chica-cabeza">
+              <polygon points="124,112 132,108 132,158 122,155" fill="#D2691E" stroke="#231F1D" stroke-width="1.2"/>
+              <polygon points="132,102 188,102 188,158 132,158" fill="#F4A0A0" stroke="#231F1D" stroke-width="1.4"/>
+              <polygon points="188,102 206,89 206,145 188,158" fill="#DC8383" stroke="#231F1D" stroke-width="1.4"/>
+              <polygon points="132,102 188,102 206,89 150,89" fill="#F9B5B5" stroke="#231F1D" stroke-width="1.4"/>
+              <line x1="135" y1="114" x2="135" y2="152" stroke="#D2691E" stroke-width="2.4" stroke-linecap="round"/>
+              <line x1="185" y1="114" x2="185" y2="152" stroke="#D2691E" stroke-width="2.4" stroke-linecap="round"/>
+              <line x1="193" y1="110" x2="193" y2="148" stroke="#B85614" stroke-width="2.2" stroke-linecap="round"/>
+              <line x1="200" y1="104" x2="200" y2="142" stroke="#B85614" stroke-width="2.2" stroke-linecap="round"/>
+              <polygon points="130,99 190,99 190,115 130,115" fill="#20B2AA" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="190,99 208,87 208,103 190,115" fill="#178D86" stroke="#231F1D" stroke-width="1.3"/>
+              <polygon points="130,99 190,99 208,87 148,87" fill="#31C7BF" stroke="#231F1D" stroke-width="1.3"/>
+              <rect x="140" y="102" width="6" height="10" rx="1" fill="#1A5C57"/>
+              <rect x="157" y="102" width="6" height="10" rx="1" fill="#1A5C57"/>
+              <rect x="174" y="102" width="6" height="10" rx="1" fill="#1A5C57"/>
+              <polygon points="195,97 210,90 207,104" fill="#20B2AA" stroke="#231F1D" stroke-width="1.1"/>
+              <circle cx="147" cy="127" r="6.8" fill="#FFFFFF" stroke="#231F1D" stroke-width="1.2"/>
+              <circle cx="148" cy="128" r="3.4" fill="#111111"/>
+              <circle cx="173" cy="127" r="6.8" fill="#FFFFFF" stroke="#231F1D" stroke-width="1.2"/>
+              <circle cx="172" cy="128" r="3.4" fill="#111111"/>
+              <path d="M159,133 L162,139 L157,140" fill="none" stroke="#231F1D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M145,144 Q160,156 175,144" fill="none" stroke="#231F1D" stroke-width="1.8" stroke-linecap="round"/>
+            </g>
+          </svg>
+          <div style="margin-top: 6px; max-width: 200px;">
+            <h3 style="font-family: 'Georgia', serif; font-size: 0.9rem; color: var(--ink); margin-bottom: 2px;">👧 Marta · La cantaribeña</h3>
+            <p style="font-size: 0.7rem; color: var(--ink-muted); margin: 0;">
+              Vestido de lunares, pañuelo turquesa, mechones naranja, sonrisa
+            </p>
+            <span class="badge badge--teal" style="font-size: 0.6rem; margin-top: 4px;">Hecha a mano por Marta</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECCIÓN: BOTÓN IMPRIMIR TODAS LAS HOJAS ──────────────────────── -->
+    <section class="print-action" style="text-align: center; margin: 24px 0;">
+      <button class="btn btn-primary" onclick="printAllSheets()" style="width: auto; padding: 12px 24px;">
+        🖨️ Imprimir todas las plantillas (4 hojas A4)
+      </button>
+    </section>
+
+    <!-- ── VISOR DE PLANTILLAS SVG ────────────────────────────────────── -->
+    <section class="svg-viewer" aria-label="Visor de plantillas SVG">
+      <div class="svg-header">
+        <h2>📐 Plantillas SVG para imprimir</h2>
+        <div class="svg-nav" role="tablist">
+          <button class="svg-nav-btn active" data-tab="chico" onclick="switchTab('chico')">Chico</button>
+          <button class="svg-nav-btn" data-tab="chica" onclick="switchTab('chica')">Chica</button>
+        </div>
+        <div class="zoom-controls" role="group" aria-label="Controles de zoom">
+          <span class="zoom-label">Zoom del visor:</span>
+          <button class="zoom-btn" onclick="stepZoom('chico', -15)">−</button>
+          <span class="zoom-readout" id="zoom-readout-chico">100%</span>
+          <button class="zoom-btn" onclick="stepZoom('chico', 15)">+</button>
+          <span class="zoom-readout" id="zoom-readout-chica">100%</span>
+          <button class="zoom-btn" onclick="stepZoom('chica', 15)">+</button>
+          <button class="zoom-btn" onclick="setZoom('chico', 60)">60%</button>
+          <button class="zoom-btn active" onclick="setZoom('chico', 100)">100%</button>
+          <button class="zoom-btn" onclick="setZoom('chico', 135)">135%</button>
+          <button class="zoom-btn" onclick="setZoom('chico', 175)">175%</button>
+        </div>
+      </div>
+
+      <div class="svg-content-grid">
+        <div class="svg-content" id="svg-content-chico">
+          <div class="svg-grid-row">
+            <div>
+              <img src="marioneta_chico_hoja1.svg" alt="Plano del cantaribeño, hoja 1: cabeza, pelo, torso con parche tricolor y gafas blancas">
+              <div class="svg-info">Hoja 1 · Cabeza, pelo, torso y gafas · marioneta_chico_hoja1.svg (210 × 297 mm)
+                <button class="btn btn-primary" style="margin-top: 4px; padding: 4px 8px; font-size: 0.65rem;" onclick="printSingle('marioneta_chico_hoja1.svg', 'Cantaribeño — Hoja 1')">Imprimir</button>
+              </div>
+            </div>
+            <div>
+              <img src="marioneta_chico_hoja2.svg" alt="Plano del cantaribeño, hoja 2: brazos, piernas de cuadros, zapatos turquesa y cruceta reforzada">
+              <div class="svg-info">Hoja 2 · Brazos, piernas, zapatos y cruceta · marioneta_chico_hoja2.svg (210 × 297 mm)
+                <button class="btn btn-primary" style="margin-top: 4px; padding: 4px 8px; font-size: 0.65rem;" onclick="printSingle('marioneta_chico_hoja2.svg', 'Cantaribeño — Hoja 2')">Imprimir</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="svg-content" id="svg-content-chica" style="display:none;">
+          <div class="svg-grid-row">
+            <div>
+              <img src="marioneta_chica_hoja1.svg" alt="Plano de la cantaribeña, hoja 1: cabeza rosada sonriente, pañuelo turquesa, vestido de lunares y mechones">
+              <div class="svg-info">Hoja 1 · Cabeza, pañuelo, vestido y mechones · marioneta_chica_hoja1.svg (210 × 297 mm)
+                <button class="btn btn-primary" style="margin-top: 4px; padding: 4px 8px; font-size: 0.65rem;" onclick="printSingle('marioneta_chica_hoja1.svg', 'Cantaribeña — Hoja 1')">Imprimir</button>
+              </div>
+            </div>
+            <div>
+              <img src="marioneta_chica_hoja2.svg" alt="Plano de la cantaribeña, hoja 2: mangas de lunares, piernas, zapatos turquesa y cruceta reforzada">
+              <div class="svg-info">Hoja 2 · Brazos, piernas, zapatos y cruceta · marioneta_chica_hoja2.svg (210 × 297 mm)
+                <button class="btn btn-primary" style="margin-top: 4px; padding: 4px 8px; font-size: 0.65rem;" onclick="printSingle('marioneta_chica_hoja2.svg', 'Cantaribeña — Hoja 2')">Imprimir</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── BOTÓN EXPANSIBLE DE MATERIALES Y PASOS ──────────────────────── -->
+    <section class="materials-section">
+      <div class="materials-trigger">
+        <button class="materials-btn" onclick="toggleMaterials(this)">
+          📋 Materiales y pasos para volver a armar las marionetas
+          <span class="btn-arrow">▼</span>
+        </button>
+      </div>
+      <div class="materials-content" id="materials-content">
+        <div class="materials-grid">
+          <!-- 1. Lo que necesitamos -->
+          <div>
+            <strong style="font-family: 'Georgia', serif; font-size: 0.85rem; color: var(--terracotta);">1. Lo que necesitamos</strong>
+            <div class="quick-checklist" id="quick-checklist">
+              <div class="quick-grid" id="quick-grid"></div>
+            </div>
+          </div>
+
+          <!-- 2. Cómo volver a armarlos -->
+          <div>
+            <strong style="font-family: 'Georgia', serif; font-size: 0.85rem; color: var(--terracotta);">2. Cómo volver a armarlos</strong>
+            <div class="quick-checklist" style="margin-top: 12px;">
+              <div class="quick-grid" style="margin-top: 8px;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      // ── INICIALIZAR TABS SVG ──────────────────────────────────────────
+      function switchTab(tabName) {
+        // Actualizar estado visual de los botones
+        document.querySelectorAll('.svg-nav-btn').forEach((btn) => {
+          const isMatch = btn.dataset.tab === tabName;
+          btn.classList.toggle('active', isMatch);
+          btn.setAttribute('aria-selected', String(isMatch));
+        });
+        
+        // Mostrar/ocultar contenido correspondiente
+        document.getElementById('svg-content-chico').style.display = tabName === 'chico' ? 'block' : 'none';
+        document.getElementById('svg-content-chica').style.display = tabName === 'chica' ? 'block' : 'none';
+        
+        // Guardar preferencia en localStorage
+        try { localStorage.setItem('lastSvgTab', tabName); } catch(e) {}
+      }
+      
+      // Cargar el tab guardado o por defecto al iniciar
+      document.addEventListener('DOMContentLoaded', () => {
+        const saved = localStorage.getItem('lastSvgTab');
+        if (saved) switchTab(saved);
+        else switchTab('3d'); // Tab por defecto
+      });
+
+      // ── TOGGLE MATERIALES ────────────────────────────────────────────
+      function toggleMaterials(btn) {
+        const content = document.getElementById('materials-content');
+        const quick = document.getElementById('quick-checklist');
+        const expanded = btn.classList.contains('expanded');
+        
+        btn.classList.toggle('expanded', !expanded);
+        content.classList.toggle('expanded', !expanded);
+        quick.classList.toggle('expanded', !expanded);
+        
+        // Generar contenido completo
+        if (!expanded) {
+          // Items "1. Lo que necesitamos"
+          const needs = [
+            '4 hojas de cartulina A4 (200–250 g/m², acabado mate para mejor pegado)',
+            'Tijeras de precisión y cúter (para el interior de las gafas del cantaribeño)',
+            'Regla metálica y plegadora (o bolígrafo sin tinta para marcar dobleces)',
+            'Cola blanca o pegamento en barra fuerte para unir solapas T1–T99',
+            'Aguja gruesa o punzón para perforar las marcas magenta ⊕',
+            'Hilo de nylon transparente o hilo resistente (~3 metros por marioneta)'
+          ];
+          const quickGrid = document.getElementById('quick-grid');
+          quickGrid.innerHTML = '';
+          needs.forEach((item, i) => {
+            const div = document.createElement('div');
+            div.className = 'quick-item';
+            div.innerHTML = `<input type="checkbox" id="n${i}" data-item="${i}"><span>${item}</span>`;
+            quickGrid.appendChild(div);
+          });
+          // Items "2. Cómo volver a armarlos"
+          const steps = [
+            'Comprobar escala 1:1: Imprimir al 100% sin márgenes y medir que la regla inferior mida exactamente 5.0 cm',
+            'Marcar dobleces: Hender líneas rojas (montaña ▲) hacia fuera y azules (valle ▼) hacia dentro',
+            'Recortar y pegar piezas: Cortar por el trazo negro continuo y unir las solapas grises numeradas',
+            'Detalles del cantaribeño: Pegar el casquete de pelo sobre la cabeza y doblar las patillas de las gafas blancas',
+            'Detalles de la cantaribeña: Unir las 2 tiras del pañuelo turquesa (T15–T16) alrededor de la cabeza y añadir los mechones naranja',
+            'Articular extremidades: Pasar hilo holgado por las marcas magenta ⊕ de hombros, codos, caderas, rodillas y tobillos',
+            'Montar cruceta: Doblar, pegar las piezas de refuerzo y atar los hilos largos a Cab., Esp., M.I. y M.D.'
+          ];
+          const allItems = [...needs, ...steps];
+          quickGrid.innerHTML = '';
+          allItems.forEach((item, i) => {
+            const div = document.createElement('div');
+            div.className = 'quick-item';
+            div.innerHTML = `<input type="checkbox" data-check="${i}"><span>${item}</span>`;
+            quickGrid.appendChild(div);
+          });
+          // Add change listeners
+          quickGrid.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+            cb.addEventListener('change', updateChecklistProgress);
+          });
+          updateChecklistProgress();
+        }
+      }
+
+      function updateChecklistProgress() {
+        const checkboxes = document.querySelectorAll('#materials-content .quick-item input[type="checkbox"]');
+        const checked = checkboxes.length && checkboxes.length > 0 ? 
+          Array.from(checkboxes).filter(cb => cb.checked).length : 0;
+        const total = checkboxes.length || 13;
+        const pct = Math.round((checked / total) * 100);
+        const bar = document.getElementById('check-bar');
+        if (bar) bar.style.width = `${pct}%`;
+      }
+
+  const PUPPET_SHEETS = {
+    chico: ["marioneta_chico_hoja1.svg", "marioneta_chico_hoja2.svg"],
+    chica: ["marioneta_chica_hoja1.svg", "marioneta_chica_hoja2.svg"],
+    all: [
+      "marioneta_chico_hoja1.svg",
+      "marioneta_chico_hoja2.svg",
+      "marioneta_chica_hoja1.svg",
+      "marioneta_chica_hoja2.svg"
+    ]
+  };
+
+  const zoomState = { chico: 100, chica: 100 };
+  let activeTab = "3d";
+
+  function switchTab(tab) {
+    activeTab = tab;
+    document.querySelectorAll('.svg-nav-btn').forEach((btn) => {
+      const isMatch = btn.dataset.tab === tab;
+      btn.classList.toggle('active', isMatch);
+      btn.setAttribute('aria-selected', String(isMatch));
+    });
+    
+    // Mostrar/ocultar contenido correspondiente
+    document.getElementById('svg-content-chico').style.display = tab === 'chico' ? 'block' : 'none';
+    document.getElementById('svg-content-chica').style.display = tab === 'chica' ? 'block' : 'none';
+    
+    // Actualizar zoom en visor
+    if (tab === 'chico' || tab === 'chica') {
+      populatePrintStage(PUPPET_SHEETS[tab]);
+    } else {
+      populatePrintStage(PUPPET_SHEETS.all);
+    }
+  }
+
+  function setZoom(group, pct) {
+    const clamped = Math.max(50, Math.min(200, pct));
+    zoomState[group] = clamped;
+    document.getElementById(`zoom-readout-${group}`).textContent = `${clamped}%`;
+    document.querySelectorAll(`.sheet-frame[data-zoom-group="${group}"]`).forEach((frame) => {
+      frame.style.width = `${clamped}%`;
+    });
+  }
+
+  function populatePrintStage(files) {
+    const stage = document.getElementById("print-stage");
+    stage.innerHTML = "";
+    return Promise.all(
+      files.map((src) => new Promise((resolve) => {
+        const page = document.createElement("div");
+        page.className = "print-page";
+        const img = document.createElement("img");
+        img.alt = src;
+        img.onload = () => resolve();
+        img.onerror = () => resolve();
+        img.src = src;
+        page.appendChild(img);
+        stage.appendChild(page);
+        if (img.complete) resolve();
+      }))
+    );
+  }
+
+  async function printFiles(files) {
+    await populatePrintStage(files);
+    window.print();
+  }
+
+  function printSingle(file) {
+    printFiles([file]);
+  }
+
+  function printPuppet(puppet) {
+    printFiles(PUPPET_SHEETS[puppet]);
+  }
+
+  function printAllSheets() {
+    printFiles(PUPPET_SHEETS.all);
+  }
+
+  // ── INICIALIZAR ──────────────────────────────────────────────────
+  document.addEventListener('DOMContentLoaded', () => {
+    // Inicialmente collapsed, generamos el contenido después de un pequeño delay
+    setTimeout(toggleMaterials, 100);
+  });
+    </script>
