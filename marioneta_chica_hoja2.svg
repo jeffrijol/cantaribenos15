@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="210mm" height="297mm"
+     viewBox="0 0 210 297">
+<defs>
+  <style>
+    .cut { stroke:#000000; stroke-width:0.5; stroke-linecap:round; stroke-linejoin:round; }
+    .cut-outline { stroke:#000000; stroke-width:0.5; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+    .mountain { stroke:#CC0000; stroke-width:0.38; stroke-dasharray:3.5,1.8; fill:none; }
+    .valley { stroke:#0066CC; stroke-width:0.38; stroke-dasharray:3.5,1.2,0.8,1.2; fill:none; }
+    .tab { fill:#E0E0E0; stroke:#000000; stroke-width:0.3; stroke-linejoin:round; }
+    .thread { fill:none; stroke:#FF00FF; stroke-width:0.45; }
+  </style>
+  <pattern id="cuadros" width="6" height="6" patternUnits="userSpaceOnUse">
+    <rect width="6" height="6" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="3" height="6" fill="#87CEEB" fill-opacity="0.55"/>
+    <rect x="0" y="0" width="6" height="3" fill="#5DADE2" fill-opacity="0.45"/>
+    <line x1="0" y1="0" x2="6" y2="0" stroke="#4A90B8" stroke-width="0.25"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#4A90B8" stroke-width="0.25"/>
+  </pattern>
+  <pattern id="lunares" width="8" height="8" patternUnits="userSpaceOnUse">
+    <rect width="8" height="8" fill="#1C1C2E"/>
+    <circle cx="2" cy="2" r="1.15" fill="#FFFFFF"/>
+    <circle cx="6" cy="6" r="1.15" fill="#FFFFFF"/>
+  </pattern>
+  <pattern id="lunares-sm" width="6" height="6" patternUnits="userSpaceOnUse">
+    <rect width="6" height="6" fill="#1C1C2E"/>
+    <circle cx="1.5" cy="1.5" r="0.9" fill="#FFFFFF"/>
+    <circle cx="4.5" cy="4.5" r="0.9" fill="#FFFFFF"/>
+  </pattern>
+</defs>
+<rect x="0" y="0" width="210" height="297" fill="#FFFFFF"/>
+<text x="105" y="9" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">MARIONETA CHICA — Hoja 2 de 2</text>
+<text x="105" y="14.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Brazos · Piernas · Zapatos · Cruceta de control</text>
+<g id="brazo-sup-izq" transform="translate(10,38)">
+<text x="14.5" y="-16.50" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">BRAZO SUP. IZQ.</text>
+<rect x="0" y="0" width="9" height="24" fill="url(#lunares-sm)" class="cut"/>
+<rect x="9" y="0" width="11" height="24" fill="url(#lunares-sm)" class="cut"/>
+<line x1="9" y1="0" x2="9" y2="24" class="mountain"/>
+<rect x="20" y="0" width="9" height="24" fill="url(#lunares-sm)" class="cut"/>
+<line x1="20" y1="0" x2="20" y2="24" class="mountain"/>
+<rect x="29" y="0" width="11" height="24" fill="url(#lunares-sm)" class="cut"/>
+<line x1="29" y1="0" x2="29" y2="24" class="mountain"/>
+<polygon points="40.00,0.00 45.00,1.20 45.00,22.80 40.00,24.00" class="tab"/>
+<text x="42.6" y="12.00" transform="rotate(-90 42.60 12.00)" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T30</text>
+<rect x="9" y="-9" width="11" height="9" fill="url(#lunares-sm)" class="cut"/>
+<line x1="9" y1="0" x2="20" y2="0" class="mountain"/>
+<polygon points="9.00,-9.00 10.20,-14.00 18.80,-14.00 20.00,-9.00" class="tab"/>
+<text x="14.5" y="-11.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T31</text>
+<rect x="9" y="24" width="11" height="9" fill="url(#lunares-sm)" class="cut"/>
+<line x1="9" y1="24" x2="20" y2="24" class="mountain"/>
+<polygon points="9.00,33.00 10.20,38.00 18.80,38.00 20.00,33.00" class="tab"/>
+<text x="14.5" y="35.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T32</text>
+<polygon points="0.00,0.00 1.08,-5.00 7.92,-5.00 9.00,0.00" class="tab"/>
+<text x="4.5" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T33</text>
+<polygon points="0.00,24.00 1.08,29.00 7.92,29.00 9.00,24.00" class="tab"/>
+<text x="4.5" y="26.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T34</text>
+<polygon points="20.00,0.00 21.08,-5.00 27.92,-5.00 29.00,0.00" class="tab"/>
+<text x="24.5" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T35</text>
+<polygon points="20.00,24.00 21.08,29.00 27.92,29.00 29.00,24.00" class="tab"/>
+<text x="24.5" y="26.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T36</text>
+<circle cx="14.50" cy="-4.50" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="13.00" y1="-4.50" x2="16.00" y2="-4.50" class="thread"/>
+<line x1="14.50" y1="-6.00" x2="14.50" y2="-3.00" class="thread"/>
+<circle cx="14.50" cy="28.50" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="13.00" y1="28.50" x2="16.00" y2="28.50" class="thread"/>
+<line x1="14.50" y1="27.00" x2="14.50" y2="30.00" class="thread"/>
+</g>
+<g id="brazo-sup-der" transform="translate(61,38)">
+<text x="14.5" y="-16.50" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">BRAZO SUP. DER.</text>
+<rect x="0" y="0" width="9" height="24" fill="url(#lunares-sm)" class="cut"/>
+<rect x="9" y="0" width="11" height="24" fill="url(#lunares-sm)" class="cut"/>
+<line x1="9" y1="0" x2="9" y2="24" class="mountain"/>
+<rect x="20" y="0" width="9" height="24" fill="url(#lunares-sm)" class="cut"/>
+<line x1="20" y1="0" x2="20" y2="24" class="mountain"/>
+<rect x="29" y="0" width="11" height="24" fill="url(#lunares-sm)" class="cut"/>
+<line x1="29" y1="0" x2="29" y2="24" class="mountain"/>
+<polygon points="40.00,0.00 45.00,1.20 45.00,22.80 40.00,24.00" class="tab"/>
+<text x="42.6" y="12.00" transform="rotate(-90 42.60 12.00)" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T37</text>
+<rect x="9" y="-9" width="11" height="9" fill="url(#lunares-sm)" class="cut"/>
+<line x1="9" y1="0" x2="20" y2="0" class="mountain"/>
+<polygon points="9.00,-9.00 10.20,-14.00 18.80,-14.00 20.00,-9.00" class="tab"/>
+<text x="14.5" y="-11.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T38</text>
+<rect x="9" y="24" width="11" height="9" fill="url(#lunares-sm)" class="cut"/>
+<line x1="9" y1="24" x2="20" y2="24" class="mountain"/>
+<polygon points="9.00,33.00 10.20,38.00 18.80,38.00 20.00,33.00" class="tab"/>
+<text x="14.5" y="35.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T39</text>
+<polygon points="0.00,0.00 1.08,-5.00 7.92,-5.00 9.00,0.00" class="tab"/>
+<text x="4.5" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T40</text>
+<polygon points="0.00,24.00 1.08,29.00 7.92,29.00 9.00,24.00" class="tab"/>
+<text x="4.5" y="26.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T41</text>
+<polygon points="20.00,0.00 21.08,-5.00 27.92,-5.00 29.00,0.00" class="tab"/>
+<text x="24.5" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T42</text>
+<polygon points="20.00,24.00 21.08,29.00 27.92,29.00 29.00,24.00" class="tab"/>
+<text x="24.5" y="26.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T43</text>
+<circle cx="14.50" cy="-4.50" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="13.00" y1="-4.50" x2="16.00" y2="-4.50" class="thread"/>
+<line x1="14.50" y1="-6.00" x2="14.50" y2="-3.00" class="thread"/>
+<circle cx="14.50" cy="28.50" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="13.00" y1="28.50" x2="16.00" y2="28.50" class="thread"/>
+<line x1="14.50" y1="27.00" x2="14.50" y2="30.00" class="thread"/>
+</g>
+<g id="brazo-inf-izq" transform="translate(112,38)">
+<text x="13" y="-15.50" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">BRAZO INF. IZQ.</text>
+<rect x="0" y="0" width="8" height="21" fill="#F4A0A0" class="cut"/>
+<rect x="8" y="0" width="10" height="21" fill="#F4A0A0" class="cut"/>
+<line x1="8" y1="0" x2="8" y2="21" class="mountain"/>
+<rect x="18" y="0" width="8" height="21" fill="#F4A0A0" class="cut"/>
+<line x1="18" y1="0" x2="18" y2="21" class="mountain"/>
+<rect x="26" y="0" width="10" height="21" fill="#F4A0A0" class="cut"/>
+<line x1="26" y1="0" x2="26" y2="21" class="mountain"/>
+<polygon points="36.00,0.00 41.00,1.20 41.00,19.80 36.00,21.00" class="tab"/>
+<text x="38.6" y="10.50" transform="rotate(-90 38.60 10.50)" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T44</text>
+<rect x="8" y="-8" width="10" height="8" fill="#F4A0A0" class="cut"/>
+<line x1="8" y1="0" x2="18" y2="0" class="mountain"/>
+<polygon points="8.00,-8.00 9.20,-13.00 16.80,-13.00 18.00,-8.00" class="tab"/>
+<text x="13" y="-10.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T45</text>
+<rect x="8" y="21" width="10" height="8" fill="#F4A0A0" class="cut"/>
+<line x1="8" y1="21" x2="18" y2="21" class="mountain"/>
+<polygon points="8.00,29.00 9.20,34.00 16.80,34.00 18.00,29.00" class="tab"/>
+<text x="13" y="31.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T46</text>
+<polygon points="0.00,0.00 0.96,-5.00 7.04,-5.00 8.00,0.00" class="tab"/>
+<text x="4" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T47</text>
+<polygon points="0.00,21.00 0.96,26.00 7.04,26.00 8.00,21.00" class="tab"/>
+<text x="4" y="23.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T48</text>
+<polygon points="18.00,0.00 18.96,-5.00 25.04,-5.00 26.00,0.00" class="tab"/>
+<text x="22" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T49</text>
+<polygon points="18.00,21.00 18.96,26.00 25.04,26.00 26.00,21.00" class="tab"/>
+<text x="22" y="23.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T50</text>
+<circle cx="13.00" cy="-4.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="11.50" y1="-4.00" x2="14.50" y2="-4.00" class="thread"/>
+<line x1="13.00" y1="-5.50" x2="13.00" y2="-2.50" class="thread"/>
+</g>
+<g id="brazo-inf-der" transform="translate(159,38)">
+<text x="13" y="-15.50" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">BRAZO INF. DER.</text>
+<rect x="0" y="0" width="8" height="21" fill="#F4A0A0" class="cut"/>
+<rect x="8" y="0" width="10" height="21" fill="#F4A0A0" class="cut"/>
+<line x1="8" y1="0" x2="8" y2="21" class="mountain"/>
+<rect x="18" y="0" width="8" height="21" fill="#F4A0A0" class="cut"/>
+<line x1="18" y1="0" x2="18" y2="21" class="mountain"/>
+<rect x="26" y="0" width="10" height="21" fill="#F4A0A0" class="cut"/>
+<line x1="26" y1="0" x2="26" y2="21" class="mountain"/>
+<polygon points="36.00,0.00 41.00,1.20 41.00,19.80 36.00,21.00" class="tab"/>
+<text x="38.6" y="10.50" transform="rotate(-90 38.60 10.50)" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T51</text>
+<rect x="8" y="-8" width="10" height="8" fill="#F4A0A0" class="cut"/>
+<line x1="8" y1="0" x2="18" y2="0" class="mountain"/>
+<polygon points="8.00,-8.00 9.20,-13.00 16.80,-13.00 18.00,-8.00" class="tab"/>
+<text x="13" y="-10.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T52</text>
+<rect x="8" y="21" width="10" height="8" fill="#F4A0A0" class="cut"/>
+<line x1="8" y1="21" x2="18" y2="21" class="mountain"/>
+<polygon points="8.00,29.00 9.20,34.00 16.80,34.00 18.00,29.00" class="tab"/>
+<text x="13" y="31.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T53</text>
+<polygon points="0.00,0.00 0.96,-5.00 7.04,-5.00 8.00,0.00" class="tab"/>
+<text x="4" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T54</text>
+<polygon points="0.00,21.00 0.96,26.00 7.04,26.00 8.00,21.00" class="tab"/>
+<text x="4" y="23.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T55</text>
+<polygon points="18.00,0.00 18.96,-5.00 25.04,-5.00 26.00,0.00" class="tab"/>
+<text x="22" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T56</text>
+<polygon points="18.00,21.00 18.96,26.00 25.04,26.00 26.00,21.00" class="tab"/>
+<text x="22" y="23.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T57</text>
+<circle cx="13.00" cy="-4.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="11.50" y1="-4.00" x2="14.50" y2="-4.00" class="thread"/>
+<line x1="13.00" y1="-5.50" x2="13.00" y2="-2.50" class="thread"/>
+</g>
+<g id="pierna-sup-izq" transform="translate(12,100)">
+<text x="16.5" y="-17.50" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">PIERNA SUP. IZQ.</text>
+<rect x="0" y="0" width="10" height="24" fill="url(#lunares-sm)" class="cut"/>
+<rect x="10" y="0" width="13" height="24" fill="url(#lunares-sm)" class="cut"/>
+<line x1="10" y1="0" x2="10" y2="24" class="mountain"/>
+<rect x="23" y="0" width="10" height="24" fill="url(#lunares-sm)" class="cut"/>
+<line x1="23" y1="0" x2="23" y2="24" class="mountain"/>
+<rect x="33" y="0" width="13" height="24" fill="url(#lunares-sm)" class="cut"/>
+<line x1="33" y1="0" x2="33" y2="24" class="mountain"/>
+<polygon points="46.00,0.00 51.00,1.20 51.00,22.80 46.00,24.00" class="tab"/>
+<text x="48.6" y="12.00" transform="rotate(-90 48.60 12.00)" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T58</text>
+<rect x="10" y="-10" width="13" height="10" fill="url(#lunares-sm)" class="cut"/>
+<line x1="10" y1="0" x2="23" y2="0" class="mountain"/>
+<polygon points="10.00,-10.00 11.20,-15.00 21.80,-15.00 23.00,-10.00" class="tab"/>
+<text x="16.5" y="-12.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T59</text>
+<rect x="10" y="24" width="13" height="10" fill="url(#lunares-sm)" class="cut"/>
+<line x1="10" y1="24" x2="23" y2="24" class="mountain"/>
+<polygon points="10.00,34.00 11.20,39.00 21.80,39.00 23.00,34.00" class="tab"/>
+<text x="16.5" y="36.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T60</text>
+<polygon points="0.00,0.00 1.20,-5.00 8.80,-5.00 10.00,0.00" class="tab"/>
+<text x="5" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T61</text>
+<polygon points="0.00,24.00 1.20,29.00 8.80,29.00 10.00,24.00" class="tab"/>
+<text x="5" y="26.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T62</text>
+<polygon points="23.00,0.00 24.20,-5.00 31.80,-5.00 33.00,0.00" class="tab"/>
+<text x="28" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T63</text>
+<polygon points="23.00,24.00 24.20,29.00 31.80,29.00 33.00,24.00" class="tab"/>
+<text x="28" y="26.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T64</text>
+<circle cx="16.50" cy="-5.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="15.00" y1="-5.00" x2="18.00" y2="-5.00" class="thread"/>
+<line x1="16.50" y1="-6.50" x2="16.50" y2="-3.50" class="thread"/>
+<circle cx="16.50" cy="29.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="15.00" y1="29.00" x2="18.00" y2="29.00" class="thread"/>
+<line x1="16.50" y1="27.50" x2="16.50" y2="30.50" class="thread"/>
+</g>
+<g id="pierna-sup-der" transform="translate(72,100)">
+<text x="16.5" y="-17.50" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">PIERNA SUP. DER.</text>
+<rect x="0" y="0" width="10" height="24" fill="url(#lunares-sm)" class="cut"/>
+<rect x="10" y="0" width="13" height="24" fill="url(#lunares-sm)" class="cut"/>
+<line x1="10" y1="0" x2="10" y2="24" class="mountain"/>
+<rect x="23" y="0" width="10" height="24" fill="url(#lunares-sm)" class="cut"/>
+<line x1="23" y1="0" x2="23" y2="24" class="mountain"/>
+<rect x="33" y="0" width="13" height="24" fill="url(#lunares-sm)" class="cut"/>
+<line x1="33" y1="0" x2="33" y2="24" class="mountain"/>
+<polygon points="46.00,0.00 51.00,1.20 51.00,22.80 46.00,24.00" class="tab"/>
+<text x="48.6" y="12.00" transform="rotate(-90 48.60 12.00)" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T65</text>
+<rect x="10" y="-10" width="13" height="10" fill="url(#lunares-sm)" class="cut"/>
+<line x1="10" y1="0" x2="23" y2="0" class="mountain"/>
+<polygon points="10.00,-10.00 11.20,-15.00 21.80,-15.00 23.00,-10.00" class="tab"/>
+<text x="16.5" y="-12.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T66</text>
+<rect x="10" y="24" width="13" height="10" fill="url(#lunares-sm)" class="cut"/>
+<line x1="10" y1="24" x2="23" y2="24" class="mountain"/>
+<polygon points="10.00,34.00 11.20,39.00 21.80,39.00 23.00,34.00" class="tab"/>
+<text x="16.5" y="36.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T67</text>
+<polygon points="0.00,0.00 1.20,-5.00 8.80,-5.00 10.00,0.00" class="tab"/>
+<text x="5" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T68</text>
+<polygon points="0.00,24.00 1.20,29.00 8.80,29.00 10.00,24.00" class="tab"/>
+<text x="5" y="26.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T69</text>
+<polygon points="23.00,0.00 24.20,-5.00 31.80,-5.00 33.00,0.00" class="tab"/>
+<text x="28" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T70</text>
+<polygon points="23.00,24.00 24.20,29.00 31.80,29.00 33.00,24.00" class="tab"/>
+<text x="28" y="26.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T71</text>
+<circle cx="16.50" cy="-5.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="15.00" y1="-5.00" x2="18.00" y2="-5.00" class="thread"/>
+<line x1="16.50" y1="-6.50" x2="16.50" y2="-3.50" class="thread"/>
+<circle cx="16.50" cy="29.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="15.00" y1="29.00" x2="18.00" y2="29.00" class="thread"/>
+<line x1="16.50" y1="27.50" x2="16.50" y2="30.50" class="thread"/>
+</g>
+<g id="pierna-inf-izq" transform="translate(12,162)">
+<text x="14.5" y="-16.50" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">PIERNA INF. IZQ.</text>
+<rect x="0" y="0" width="9" height="21" fill="#F4A0A0" class="cut"/>
+<rect x="9" y="0" width="11" height="21" fill="#F4A0A0" class="cut"/>
+<line x1="9" y1="0" x2="9" y2="21" class="mountain"/>
+<rect x="20" y="0" width="9" height="21" fill="#F4A0A0" class="cut"/>
+<line x1="20" y1="0" x2="20" y2="21" class="mountain"/>
+<rect x="29" y="0" width="11" height="21" fill="#F4A0A0" class="cut"/>
+<line x1="29" y1="0" x2="29" y2="21" class="mountain"/>
+<polygon points="40.00,0.00 45.00,1.20 45.00,19.80 40.00,21.00" class="tab"/>
+<text x="42.6" y="10.50" transform="rotate(-90 42.60 10.50)" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T72</text>
+<rect x="9" y="-9" width="11" height="9" fill="#F4A0A0" class="cut"/>
+<line x1="9" y1="0" x2="20" y2="0" class="mountain"/>
+<polygon points="9.00,-9.00 10.20,-14.00 18.80,-14.00 20.00,-9.00" class="tab"/>
+<text x="14.5" y="-11.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T73</text>
+<rect x="9" y="21" width="11" height="9" fill="#F4A0A0" class="cut"/>
+<line x1="9" y1="21" x2="20" y2="21" class="mountain"/>
+<polygon points="9.00,30.00 10.20,35.00 18.80,35.00 20.00,30.00" class="tab"/>
+<text x="14.5" y="32.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T74</text>
+<polygon points="0.00,0.00 1.08,-5.00 7.92,-5.00 9.00,0.00" class="tab"/>
+<text x="4.5" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T75</text>
+<polygon points="0.00,21.00 1.08,26.00 7.92,26.00 9.00,21.00" class="tab"/>
+<text x="4.5" y="23.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T76</text>
+<polygon points="20.00,0.00 21.08,-5.00 27.92,-5.00 29.00,0.00" class="tab"/>
+<text x="24.5" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T77</text>
+<polygon points="20.00,21.00 21.08,26.00 27.92,26.00 29.00,21.00" class="tab"/>
+<text x="24.5" y="23.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T78</text>
+<circle cx="14.50" cy="-4.50" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="13.00" y1="-4.50" x2="16.00" y2="-4.50" class="thread"/>
+<line x1="14.50" y1="-6.00" x2="14.50" y2="-3.00" class="thread"/>
+<circle cx="14.50" cy="25.50" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="13.00" y1="25.50" x2="16.00" y2="25.50" class="thread"/>
+<line x1="14.50" y1="24.00" x2="14.50" y2="27.00" class="thread"/>
+</g>
+<g id="pierna-inf-der" transform="translate(72,162)">
+<text x="14.5" y="-16.50" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">PIERNA INF. DER.</text>
+<rect x="0" y="0" width="9" height="21" fill="#F4A0A0" class="cut"/>
+<rect x="9" y="0" width="11" height="21" fill="#F4A0A0" class="cut"/>
+<line x1="9" y1="0" x2="9" y2="21" class="mountain"/>
+<rect x="20" y="0" width="9" height="21" fill="#F4A0A0" class="cut"/>
+<line x1="20" y1="0" x2="20" y2="21" class="mountain"/>
+<rect x="29" y="0" width="11" height="21" fill="#F4A0A0" class="cut"/>
+<line x1="29" y1="0" x2="29" y2="21" class="mountain"/>
+<polygon points="40.00,0.00 45.00,1.20 45.00,19.80 40.00,21.00" class="tab"/>
+<text x="42.6" y="10.50" transform="rotate(-90 42.60 10.50)" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T79</text>
+<rect x="9" y="-9" width="11" height="9" fill="#F4A0A0" class="cut"/>
+<line x1="9" y1="0" x2="20" y2="0" class="mountain"/>
+<polygon points="9.00,-9.00 10.20,-14.00 18.80,-14.00 20.00,-9.00" class="tab"/>
+<text x="14.5" y="-11.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T80</text>
+<rect x="9" y="21" width="11" height="9" fill="#F4A0A0" class="cut"/>
+<line x1="9" y1="21" x2="20" y2="21" class="mountain"/>
+<polygon points="9.00,30.00 10.20,35.00 18.80,35.00 20.00,30.00" class="tab"/>
+<text x="14.5" y="32.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T81</text>
+<polygon points="0.00,0.00 1.08,-5.00 7.92,-5.00 9.00,0.00" class="tab"/>
+<text x="4.5" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T82</text>
+<polygon points="0.00,21.00 1.08,26.00 7.92,26.00 9.00,21.00" class="tab"/>
+<text x="4.5" y="23.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T83</text>
+<polygon points="20.00,0.00 21.08,-5.00 27.92,-5.00 29.00,0.00" class="tab"/>
+<text x="24.5" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T84</text>
+<polygon points="20.00,21.00 21.08,26.00 27.92,26.00 29.00,21.00" class="tab"/>
+<text x="24.5" y="23.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T85</text>
+<circle cx="14.50" cy="-4.50" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="13.00" y1="-4.50" x2="16.00" y2="-4.50" class="thread"/>
+<line x1="14.50" y1="-6.00" x2="14.50" y2="-3.00" class="thread"/>
+<circle cx="14.50" cy="25.50" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="13.00" y1="25.50" x2="16.00" y2="25.50" class="thread"/>
+<line x1="14.50" y1="24.00" x2="14.50" y2="27.00" class="thread"/>
+</g>
+<g id="zapato-izq" transform="translate(12,222)">
+<text x="15.5" y="-17.50" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">ZAPATO IZQ.</text>
+<rect x="0" y="0" width="10" height="10" fill="#2AA198" class="cut"/>
+<rect x="10" y="0" width="11" height="10" fill="#2AA198" class="cut"/>
+<line x1="10" y1="0" x2="10" y2="10" class="mountain"/>
+<rect x="21" y="0" width="10" height="10" fill="#2AA198" class="cut"/>
+<line x1="21" y1="0" x2="21" y2="10" class="mountain"/>
+<rect x="31" y="0" width="11" height="10" fill="#2AA198" class="cut"/>
+<line x1="31" y1="0" x2="31" y2="10" class="mountain"/>
+<polygon points="42.00,0.00 47.00,1.20 47.00,8.80 42.00,10.00" class="tab"/>
+<text x="44.6" y="5.00" transform="rotate(-90 44.60 5.00)" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T86</text>
+<rect x="10" y="-10" width="11" height="10" fill="#2AA198" class="cut"/>
+<line x1="10" y1="0" x2="21" y2="0" class="mountain"/>
+<polygon points="10.00,-10.00 11.20,-15.00 19.80,-15.00 21.00,-10.00" class="tab"/>
+<text x="15.5" y="-12.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T87</text>
+<rect x="10" y="10" width="11" height="10" fill="#2AA198" class="cut"/>
+<line x1="10" y1="10" x2="21" y2="10" class="mountain"/>
+<polygon points="10.00,20.00 11.20,25.00 19.80,25.00 21.00,20.00" class="tab"/>
+<text x="15.5" y="22.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T88</text>
+<polygon points="0.00,0.00 1.20,-5.00 8.80,-5.00 10.00,0.00" class="tab"/>
+<text x="5" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T89</text>
+<polygon points="0.00,10.00 1.20,15.00 8.80,15.00 10.00,10.00" class="tab"/>
+<text x="5" y="12.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T90</text>
+<polygon points="21.00,0.00 22.20,-5.00 29.80,-5.00 31.00,0.00" class="tab"/>
+<text x="26" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T91</text>
+<polygon points="21.00,10.00 22.20,15.00 29.80,15.00 31.00,10.00" class="tab"/>
+<text x="26" y="12.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T92</text>
+<circle cx="15.50" cy="-5.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="14.00" y1="-5.00" x2="17.00" y2="-5.00" class="thread"/>
+<line x1="15.50" y1="-6.50" x2="15.50" y2="-3.50" class="thread"/>
+</g>
+<g id="zapato-der" transform="translate(72,222)">
+<text x="15.5" y="-17.50" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">ZAPATO DER.</text>
+<rect x="0" y="0" width="10" height="10" fill="#2AA198" class="cut"/>
+<rect x="10" y="0" width="11" height="10" fill="#2AA198" class="cut"/>
+<line x1="10" y1="0" x2="10" y2="10" class="mountain"/>
+<rect x="21" y="0" width="10" height="10" fill="#2AA198" class="cut"/>
+<line x1="21" y1="0" x2="21" y2="10" class="mountain"/>
+<rect x="31" y="0" width="11" height="10" fill="#2AA198" class="cut"/>
+<line x1="31" y1="0" x2="31" y2="10" class="mountain"/>
+<polygon points="42.00,0.00 47.00,1.20 47.00,8.80 42.00,10.00" class="tab"/>
+<text x="44.6" y="5.00" transform="rotate(-90 44.60 5.00)" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T93</text>
+<rect x="10" y="-10" width="11" height="10" fill="#2AA198" class="cut"/>
+<line x1="10" y1="0" x2="21" y2="0" class="mountain"/>
+<polygon points="10.00,-10.00 11.20,-15.00 19.80,-15.00 21.00,-10.00" class="tab"/>
+<text x="15.5" y="-12.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T94</text>
+<rect x="10" y="10" width="11" height="10" fill="#2AA198" class="cut"/>
+<line x1="10" y1="10" x2="21" y2="10" class="mountain"/>
+<polygon points="10.00,20.00 11.20,25.00 19.80,25.00 21.00,20.00" class="tab"/>
+<text x="15.5" y="22.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T95</text>
+<polygon points="0.00,0.00 1.20,-5.00 8.80,-5.00 10.00,0.00" class="tab"/>
+<text x="5" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T96</text>
+<polygon points="0.00,10.00 1.20,15.00 8.80,15.00 10.00,10.00" class="tab"/>
+<text x="5" y="12.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T97</text>
+<polygon points="21.00,0.00 22.20,-5.00 29.80,-5.00 31.00,0.00" class="tab"/>
+<text x="26" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T98</text>
+<polygon points="21.00,10.00 22.20,15.00 29.80,15.00 31.00,10.00" class="tab"/>
+<text x="26" y="12.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T99</text>
+<circle cx="15.50" cy="-5.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="14.00" y1="-5.00" x2="17.00" y2="-5.00" class="thread"/>
+<line x1="15.50" y1="-6.50" x2="15.50" y2="-3.50" class="thread"/>
+</g>
+
+<g id="cruceta-control" transform="translate(136,138)">
+  <text x="30" y="-7" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">CRUCETA DE CONTROL</text>
+  <text x="30" y="-2" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Doblar por la línea roja y pegar refuerzo</text>
+  <!-- Barra principal 60x10 (doblar al medio = 5mm doble) -->
+  <rect x="0" y="3" width="60" height="10" fill="#D2B48C" class="cut"/>
+  <line x1="0" y1="8" x2="60" y2="8" class="mountain"/>
+  <circle cx="8.00" cy="8.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="6.50" y1="8.00" x2="9.50" y2="8.00" class="thread"/>
+<line x1="8.00" y1="6.50" x2="8.00" y2="9.50" class="thread"/>
+
+  <circle cx="52.00" cy="8.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="50.50" y1="8.00" x2="53.50" y2="8.00" class="thread"/>
+<line x1="52.00" y1="6.50" x2="52.00" y2="9.50" class="thread"/>
+
+  <text x="8" y="17" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Cab.</text>
+  <text x="52" y="17" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Esp.</text>
+  <!-- Barra transversal 46x10 -->
+  <rect x="7" y="21" width="46" height="10" fill="#D2B48C" class="cut"/>
+  <line x1="7" y1="26" x2="53" y2="26" class="mountain"/>
+  <circle cx="13.00" cy="26.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="11.50" y1="26.00" x2="14.50" y2="26.00" class="thread"/>
+<line x1="13.00" y1="24.50" x2="13.00" y2="27.50" class="thread"/>
+
+  <circle cx="47.00" cy="26.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="45.50" y1="26.00" x2="48.50" y2="26.00" class="thread"/>
+<line x1="47.00" y1="24.50" x2="47.00" y2="27.50" class="thread"/>
+
+  <text x="13" y="35" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">M.I.</text>
+  <text x="47" y="35" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">M.D.</text>
+  <!-- Zona central pegar -->
+  <rect x="22" y="13" width="16" height="8" fill="#E0E0E0" stroke="#000000" stroke-width="0.3"/>
+  <text x="30" y="17.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">PEGAR</text>
+  <!-- Pieza de refuerzo -->
+  <text x="30" y="42" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Refuerzo (pegar en reverso):</text>
+  <rect x="0" y="45" width="60" height="8" fill="#E8D5B8" class="cut"/>
+  <rect x="7" y="56" width="46" height="8" fill="#E8D5B8" class="cut"/>
+  <text x="30" y="49.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">REFUERZO LARGO</text>
+  <text x="30" y="60.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">REFUERZO CORTO</text>
+</g>
+
+<!-- LEYENDA -->
+<g id="leyenda" transform="translate(10,258)">
+  <text x="8.18" y="3" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">LEYENDA:</text>
+  <line x1="0" y1="8" x2="14" y2="8" class="cut-outline"/>
+  <text x="27.23" y="9.2" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Línea de corte</text>
+  <line x1="0" y1="13.5" x2="14" y2="13.5" class="mountain"/>
+  <text x="35.77" y="14.7" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Doblez montaña (guiones)</text>
+  <line x1="0" y1="19" x2="14" y2="19" class="valley"/>
+  <text x="35.68" y="20.2" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Doblez valle (punto-guión)</text>
+  <rect x="0" y="22.5" width="10" height="4" class="tab"/>
+  <text x="35.5" y="25.7" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Solapa de pegado (5 mm)</text>
+  <circle cx="5" cy="30.5" r="1.6" class="thread"/>
+  <line x1="3" y1="30.5" x2="7" y2="30.5" class="thread"/>
+  <line x1="5" y1="28.5" x2="5" y2="32.5" class="thread"/>
+  <text x="32.47" y="31.7" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Marca para pasar hilo</text>
+</g>
+<!-- REGLA DE CONTROL 5cm -->
+<g id="regla-5cm" transform="translate(132,263)">
+  <text x="0" y="-2" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">REGLA DE CONTROL — 5 cm</text>
+  <rect x="0" y="1" width="50" height="4.5" fill="#FFFFFF" stroke="#000000" stroke-width="0.4"/>
+  <line x1="5" y1="1" x2="5" y2="3.5" stroke="#000000" stroke-width="0.25"/>
+  <line x1="10" y1="1" x2="10" y2="5.5" stroke="#000000" stroke-width="0.35"/>
+  <line x1="15" y1="1" x2="15" y2="3.5" stroke="#000000" stroke-width="0.25"/>
+  <line x1="20" y1="1" x2="20" y2="5.5" stroke="#000000" stroke-width="0.35"/>
+  <line x1="25" y1="1" x2="25" y2="3.5" stroke="#000000" stroke-width="0.25"/>
+  <line x1="30" y1="1" x2="30" y2="5.5" stroke="#000000" stroke-width="0.35"/>
+  <line x1="35" y1="1" x2="35" y2="3.5" stroke="#000000" stroke-width="0.25"/>
+  <line x1="40" y1="1" x2="40" y2="5.5" stroke="#000000" stroke-width="0.35"/>
+  <line x1="45" y1="1" x2="45" y2="3.5" stroke="#000000" stroke-width="0.25"/>
+  <text x="0" y="10.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">0</text>
+  <text x="10" y="10.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">1</text>
+  <text x="20" y="10.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">2</text>
+  <text x="30" y="10.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">3</text>
+  <text x="40" y="10.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">4</text>
+  <text x="50" y="10.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">5 cm</text>
+  <text x="25" y="16" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Imprimir al 100% (A4 sin márgenes)</text>
+</g>
+</svg>

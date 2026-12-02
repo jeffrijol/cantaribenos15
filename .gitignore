@@ -5,11 +5,14 @@ Thumbs.db
 # Ignore log files
 *.log
 
-# Ignore binary / generated files
+# Ignore binary / generated files (except project assets)
 *.png
 *.jpg
 *.jpeg
 *.svg
+!marioneta_*.svg
+!fotos/*.jpeg
+imagenes titeres/
 
 # Ignore IDE files
 .vscode/

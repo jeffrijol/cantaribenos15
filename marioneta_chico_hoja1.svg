@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="210mm" height="297mm"
+     viewBox="0 0 210 297">
+<defs>
+  <style>
+    .cut { stroke:#000000; stroke-width:0.5; stroke-linecap:round; stroke-linejoin:round; }
+    .cut-outline { stroke:#000000; stroke-width:0.5; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+    .mountain { stroke:#CC0000; stroke-width:0.38; stroke-dasharray:3.5,1.8; fill:none; }
+    .valley { stroke:#0066CC; stroke-width:0.38; stroke-dasharray:3.5,1.2,0.8,1.2; fill:none; }
+    .tab { fill:#E0E0E0; stroke:#000000; stroke-width:0.3; stroke-linejoin:round; }
+    .thread { fill:none; stroke:#FF00FF; stroke-width:0.45; }
+  </style>
+  <pattern id="cuadros" width="6" height="6" patternUnits="userSpaceOnUse">
+    <rect width="6" height="6" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="3" height="6" fill="#87CEEB" fill-opacity="0.55"/>
+    <rect x="0" y="0" width="6" height="3" fill="#5DADE2" fill-opacity="0.45"/>
+    <line x1="0" y1="0" x2="6" y2="0" stroke="#4A90B8" stroke-width="0.25"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#4A90B8" stroke-width="0.25"/>
+  </pattern>
+  <pattern id="lunares" width="8" height="8" patternUnits="userSpaceOnUse">
+    <rect width="8" height="8" fill="#1C1C2E"/>
+    <circle cx="2" cy="2" r="1.15" fill="#FFFFFF"/>
+    <circle cx="6" cy="6" r="1.15" fill="#FFFFFF"/>
+  </pattern>
+  <pattern id="lunares-sm" width="6" height="6" patternUnits="userSpaceOnUse">
+    <rect width="6" height="6" fill="#1C1C2E"/>
+    <circle cx="1.5" cy="1.5" r="0.9" fill="#FFFFFF"/>
+    <circle cx="4.5" cy="4.5" r="0.9" fill="#FFFFFF"/>
+  </pattern>
+</defs>
+<rect x="0" y="0" width="210" height="297" fill="#FFFFFF"/>
+<text x="105" y="9" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">MARIONETA CHICO — Hoja 1 de 2</text>
+<text x="105" y="14.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Cabeza · Casquete de pelo · Torso (Camiseta) · Gafas recortables</text>
+<g id="cabeza" transform="translate(15,30)">
+<text x="42" y="-7.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">CABEZA</text>
+<rect x="0" y="28" width="28" height="28" fill="#5C3A1E" class="cut"/>
+<rect x="28" y="28" width="28" height="28" fill="#5C3A1E" class="cut"/>
+<rect x="56" y="28" width="28" height="28" fill="#5C3A1E" class="cut"/>
+<rect x="84" y="28" width="28" height="28" fill="#5C3A1E" class="cut"/>
+<line x1="28" y1="28" x2="28" y2="56" class="mountain"/>
+<line x1="56" y1="28" x2="56" y2="56" class="mountain"/>
+<line x1="84" y1="28" x2="84" y2="56" class="mountain"/>
+<rect x="28" y="0" width="28" height="28" fill="#5C3A1E" class="cut"/>
+<line x1="28" y1="28" x2="56" y2="28" class="mountain"/>
+<rect x="28" y="56" width="28" height="28" fill="#5C3A1E" class="cut"/>
+<line x1="28" y1="56" x2="56" y2="56" class="mountain"/>
+<polygon points="28.00,0.00 29.20,-5.00 54.80,-5.00 56.00,0.00" class="tab"/>
+<text x="42" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T1</text>
+<polygon points="28.00,0.00 23.00,1.20 23.00,26.80 28.00,28.00" class="tab"/>
+<text x="25.6" y="14.00" transform="rotate(-90 25.60 14.00)" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T2</text>
+<polygon points="56.00,0.00 61.00,1.20 61.00,26.80 56.00,28.00" class="tab"/>
+<text x="58.6" y="14.00" transform="rotate(-90 58.60 14.00)" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T3</text>
+<polygon points="28.00,84.00 29.20,89.00 54.80,89.00 56.00,84.00" class="tab"/>
+<text x="42" y="86.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T4</text>
+<polygon points="28.00,56.00 23.00,57.20 23.00,82.80 28.00,84.00" class="tab"/>
+<text x="25.6" y="70.00" transform="rotate(-90 25.60 70.00)" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T5</text>
+<polygon points="56.00,56.00 61.00,57.20 61.00,82.80 56.00,84.00" class="tab"/>
+<text x="58.6" y="70.00" transform="rotate(-90 58.60 70.00)" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T6</text>
+<polygon points="0.00,28.00 1.20,23.00 26.80,23.00 28.00,28.00" class="tab"/>
+<text x="14" y="25.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T7</text>
+<polygon points="0.00,56.00 1.20,61.00 26.80,61.00 28.00,56.00" class="tab"/>
+<text x="14" y="58.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T8</text>
+<polygon points="0.00,28.00 -5.00,29.20 -5.00,54.80 0.00,56.00" class="tab"/>
+<text x="-2.4" y="42.00" transform="rotate(-90 -2.40 42.00)" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T9</text>
+<polygon points="56.00,28.00 57.20,23.00 82.80,23.00 84.00,28.00" class="tab"/>
+<text x="70" y="25.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T10</text>
+<polygon points="56.00,56.00 57.20,61.00 82.80,61.00 84.00,56.00" class="tab"/>
+<text x="70" y="58.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T11</text>
+<polygon points="112.00,28.00 117.00,29.20 117.00,54.80 112.00,56.00" class="tab"/>
+<text x="114.6" y="42.00" transform="rotate(-90 114.60 42.00)" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T12</text>
+<polygon points="84.00,28.00 85.20,23.00 110.80,23.00 112.00,28.00" class="tab"/>
+<text x="98" y="25.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T13</text>
+<polygon points="84.00,56.00 85.20,61.00 110.80,61.00 112.00,56.00" class="tab"/>
+<text x="98" y="58.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T14</text>
+<circle cx="42.00" cy="70.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="40.50" y1="70.00" x2="43.50" y2="70.00" class="thread"/>
+<line x1="42.00" y1="68.50" x2="42.00" y2="71.50" class="thread"/>
+</g>
+<g id="casquete-pelo" transform="translate(142,34)">
+<text x="24" y="-8" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">CASQUETE PELO</text>
+<rect x="10" y="8" width="28" height="28" fill="#3E2210" class="cut"/>
+<rect x="0" y="8" width="10" height="28" fill="#3E2210" class="cut"/>
+<line x1="10" y1="8" x2="10" y2="36" class="mountain"/>
+<rect x="38" y="8" width="10" height="28" fill="#3E2210" class="cut"/>
+<line x1="38" y1="8" x2="38" y2="36" class="mountain"/>
+<rect x="10" y="0" width="28" height="8" fill="#3E2210" class="cut"/>
+<line x1="10" y1="8" x2="38" y2="8" class="mountain"/>
+<rect x="10" y="36" width="28" height="18" fill="#3E2210" class="cut"/>
+<line x1="10" y1="36" x2="38" y2="36" class="mountain"/>
+<polygon points="0.00,8.00 1.20,3.00 8.80,3.00 10.00,8.00" class="tab"/>
+<text x="5" y="5.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T15</text>
+<polygon points="38.00,8.00 39.20,3.00 46.80,3.00 48.00,8.00" class="tab"/>
+<text x="43" y="5.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T16</text>
+<polygon points="0.00,36.00 1.20,41.00 8.80,41.00 10.00,36.00" class="tab"/>
+<text x="5" y="38.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T17</text>
+<polygon points="38.00,36.00 39.20,41.00 46.80,41.00 48.00,36.00" class="tab"/>
+<text x="43" y="38.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T18</text>
+<polygon points="10.00,54.00 11.20,59.00 36.80,59.00 38.00,54.00" class="tab"/>
+<text x="24" y="56.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T19</text>
+</g>
+<g id="torso-chico" transform="translate(15,158)">
+<text x="33" y="-26.00" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">TORSO (Camiseta)</text>
+<rect x="0" y="0" width="18" height="40" fill="#4A2F14" class="cut"/>
+<rect x="18" y="0" width="30" height="40" fill="#4A2F14" class="cut"/>
+<rect x="22" y="25" width="1.8" height="11" fill="#2E7D32"/>
+<rect x="23.8" y="25" width="1.8" height="11" fill="#FDD835"/>
+<rect x="25.6" y="25" width="1.8" height="11" fill="#C62828"/>
+<rect x="22" y="25" width="5.4" height="11" fill="none" stroke="#000000" stroke-width="0.25"/>
+<line x1="18" y1="0" x2="18" y2="40" class="mountain"/>
+<rect x="48" y="0" width="18" height="40" fill="#4A2F14" class="cut"/>
+<line x1="48" y1="0" x2="48" y2="40" class="mountain"/>
+<rect x="66" y="0" width="30" height="40" fill="#4A2F14" class="cut"/>
+<line x1="66" y1="0" x2="66" y2="40" class="mountain"/>
+<polygon points="96.00,0.00 101.00,1.20 101.00,38.80 96.00,40.00" class="tab"/>
+<text x="98.6" y="20.00" transform="rotate(-90 98.60 20.00)" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T20</text>
+<rect x="18" y="-18" width="30" height="18" fill="#4A2F14" class="cut"/>
+<line x1="18" y1="0" x2="48" y2="0" class="mountain"/>
+<polygon points="18.00,-18.00 19.20,-23.00 46.80,-23.00 48.00,-18.00" class="tab"/>
+<text x="33" y="-20.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T21</text>
+<rect x="18" y="40" width="30" height="18" fill="#4A2F14" class="cut"/>
+<line x1="18" y1="40" x2="48" y2="40" class="mountain"/>
+<polygon points="18.00,58.00 19.20,63.00 46.80,63.00 48.00,58.00" class="tab"/>
+<text x="33" y="60.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T22</text>
+<polygon points="0.00,0.00 1.20,-5.00 16.80,-5.00 18.00,0.00" class="tab"/>
+<text x="9" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T23</text>
+<polygon points="0.00,40.00 1.20,45.00 16.80,45.00 18.00,40.00" class="tab"/>
+<text x="9" y="42.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T24</text>
+<polygon points="48.00,0.00 49.20,-5.00 64.80,-5.00 66.00,0.00" class="tab"/>
+<text x="57" y="-2.30" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T25</text>
+<polygon points="48.00,40.00 49.20,45.00 64.80,45.00 66.00,40.00" class="tab"/>
+<text x="57" y="42.70" fill="#111111" font-family="Arial, sans-serif" font-size="2.5" dominant-baseline="middle" text-anchor="middle">T26</text>
+<circle cx="33.00" cy="-9.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="31.50" y1="-9.00" x2="34.50" y2="-9.00" class="thread"/>
+<line x1="33.00" y1="-10.50" x2="33.00" y2="-7.50" class="thread"/>
+</g>
+<g transform="translate(15,158)">
+<circle cx="23.00" cy="-9.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="21.50" y1="-9.00" x2="24.50" y2="-9.00" class="thread"/>
+<line x1="23.00" y1="-10.50" x2="23.00" y2="-7.50" class="thread"/>
+<circle cx="43.00" cy="-9.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="41.50" y1="-9.00" x2="44.50" y2="-9.00" class="thread"/>
+<line x1="43.00" y1="-10.50" x2="43.00" y2="-7.50" class="thread"/>
+<circle cx="23.00" cy="49.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="21.50" y1="49.00" x2="24.50" y2="49.00" class="thread"/>
+<line x1="23.00" y1="47.50" x2="23.00" y2="50.50" class="thread"/>
+<circle cx="43.00" cy="49.00" r="1.8" fill="#FFFFFF" fill-opacity="0.85" stroke="#FF00FF" stroke-width="0.45"/>
+<line x1="41.50" y1="49.00" x2="44.50" y2="49.00" class="thread"/>
+<line x1="43.00" y1="47.50" x2="43.00" y2="50.50" class="thread"/>
+</g>
+<g id="gafas-chico" transform="translate(136,155)">
+<text x="30" y="-6" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">GAFAS BLANCAS</text>
+<text x="30" y="-1" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">(Recortar y pegar en cabeza)</text>
+<rect x="3" y="12.5" width="14" height="3" fill="#FFFFFF" class="cut"/>
+<rect x="43" y="12.5" width="14" height="3" fill="#FFFFFF" class="cut"/>
+<rect x="27.5" y="12.8" width="5" height="2.4" fill="#FFFFFF" class="cut"/>
+<circle cx="22.5" cy="14" r="6" fill="#FFFFFF" class="cut"/>
+<circle cx="37.5" cy="14" r="6" fill="#FFFFFF" class="cut"/>
+<circle cx="22.5" cy="14" r="3.8" fill="#EEF6FA" class="cut"/>
+<circle cx="37.5" cy="14" r="3.8" fill="#EEF6FA" class="cut"/>
+<line x1="16.5" y1="12.5" x2="16.5" y2="15.5" class="mountain"/>
+<line x1="43.5" y1="12.5" x2="43.5" y2="15.5" class="mountain"/>
+<rect x="0" y="12.5" width="3" height="3" class="tab"/>
+<rect x="57" y="12.5" width="3" height="3" class="tab"/>
+<line x1="3" y1="12.5" x2="3" y2="15.5" class="valley"/>
+<line x1="57" y1="12.5" x2="57" y2="15.5" class="valley"/>
+<text x="30" y="25" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Recortar interior de lentes</text>
+</g>
+
+<!-- LEYENDA -->
+<g id="leyenda" transform="translate(10,258)">
+  <text x="8.18" y="3" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">LEYENDA:</text>
+  <line x1="0" y1="8" x2="14" y2="8" class="cut-outline"/>
+  <text x="27.23" y="9.2" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Línea de corte</text>
+  <line x1="0" y1="13.5" x2="14" y2="13.5" class="mountain"/>
+  <text x="35.77" y="14.7" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Doblez montaña (guiones)</text>
+  <line x1="0" y1="19" x2="14" y2="19" class="valley"/>
+  <text x="35.68" y="20.2" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Doblez valle (punto-guión)</text>
+  <rect x="0" y="22.5" width="10" height="4" class="tab"/>
+  <text x="35.5" y="25.7" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Solapa de pegado (5 mm)</text>
+  <circle cx="5" cy="30.5" r="1.6" class="thread"/>
+  <line x1="3" y1="30.5" x2="7" y2="30.5" class="thread"/>
+  <line x1="5" y1="28.5" x2="5" y2="32.5" class="thread"/>
+  <text x="32.47" y="31.7" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Marca para pasar hilo</text>
+</g>
+<!-- REGLA DE CONTROL 5cm -->
+<g id="regla-5cm" transform="translate(132,263)">
+  <text x="0" y="-2" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" font-weight="bold" dominant-baseline="middle" text-anchor="middle">REGLA DE CONTROL — 5 cm</text>
+  <rect x="0" y="1" width="50" height="4.5" fill="#FFFFFF" stroke="#000000" stroke-width="0.4"/>
+  <line x1="5" y1="1" x2="5" y2="3.5" stroke="#000000" stroke-width="0.25"/>
+  <line x1="10" y1="1" x2="10" y2="5.5" stroke="#000000" stroke-width="0.35"/>
+  <line x1="15" y1="1" x2="15" y2="3.5" stroke="#000000" stroke-width="0.25"/>
+  <line x1="20" y1="1" x2="20" y2="5.5" stroke="#000000" stroke-width="0.35"/>
+  <line x1="25" y1="1" x2="25" y2="3.5" stroke="#000000" stroke-width="0.25"/>
+  <line x1="30" y1="1" x2="30" y2="5.5" stroke="#000000" stroke-width="0.35"/>
+  <line x1="35" y1="1" x2="35" y2="3.5" stroke="#000000" stroke-width="0.25"/>
+  <line x1="40" y1="1" x2="40" y2="5.5" stroke="#000000" stroke-width="0.35"/>
+  <line x1="45" y1="1" x2="45" y2="3.5" stroke="#000000" stroke-width="0.25"/>
+  <text x="0" y="10.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">0</text>
+  <text x="10" y="10.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">1</text>
+  <text x="20" y="10.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">2</text>
+  <text x="30" y="10.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">3</text>
+  <text x="40" y="10.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">4</text>
+  <text x="50" y="10.5" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">5 cm</text>
+  <text x="25" y="16" fill="#111111" font-family="Arial, sans-serif" font-size="3.2" dominant-baseline="middle" text-anchor="middle">Imprimir al 100% (A4 sin márgenes)</text>
+</g>
+</svg>
